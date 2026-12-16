@@ -16,4 +16,4 @@ thiserror.workspace = true
 # Requêtes WMI désérialisées avec serde. Sans chrono : les dates CIM sont lues comme texte.
 wmi = { version = "0.18", default-features = false }
 winreg = "0.56"
-windows-sys = { version = "0.61", features = ["Win32_System_SystemInformation"] }
+windows-sys = { version = "0.101", features = ["Win32_System_SystemInformation"] }

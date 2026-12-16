@@ -17,7 +17,7 @@ portable-pty = "0.9"
 # Lancement de PhotoRec avec une console masquée, numéro de disque physique d'un volume,
 # liste des lecteurs et espace libre.
 [target.'cfg(windows)'.dependencies.windows-sys]
-version = "0.61"
+version = "0.101"
 features = [
     "Win32_Foundation",
     "Win32_Security",
